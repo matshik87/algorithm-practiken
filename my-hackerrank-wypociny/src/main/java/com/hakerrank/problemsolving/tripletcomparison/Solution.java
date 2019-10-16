@@ -1,4 +1,4 @@
-package com.hakerrank.tripletcomparison;
+package com.hakerrank.problemsolving.tripletcomparison;
 
 import java.io.*;
 import java.util.List;
