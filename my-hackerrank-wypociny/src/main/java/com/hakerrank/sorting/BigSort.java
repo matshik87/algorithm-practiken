@@ -1,6 +1,5 @@
 package com.hakerrank.sorting;
 
-import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -14,10 +13,9 @@ public class BigSort {
     }
 
     static List<String> sort(List<String> items) {
-        if (items.size() < 1) {
+        if (items.size() < 2) {
             return items;
         }
-
         int pivot = items.size() / 2;
         List<String> leftPart = items.subList(0, pivot);
         List<String> rightPart = items.subList(pivot, items.size());
@@ -51,7 +49,7 @@ public class BigSort {
     }
 
     public static void main(String[] args) {
-//        System.out.println("150".compareToIgnoreCase("3"));
+//        System.out.println("150".compareTo("23"));
         System.out.println(bigSorting(new ArrayList<>(Arrays.asList("1", "200", "150", "3"))));
     }
 }
